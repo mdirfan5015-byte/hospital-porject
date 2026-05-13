@@ -1,0 +1,102 @@
+/* Contact Header */
+.contact-header {
+    width: 100%;
+    padding: 80px 10%;
+    background-color: #f0f7ff;
+    text-align: center;
+}
+
+.contact-header h1 { font-size: 3.5rem; color: #2c3e50; }
+.contact-header h1 span { color: #007bff; }
+.contact-header p { color: #5d6d7e; margin-top: 15px; font-size: 1.1rem; max-width: 600px; margin-inline: auto; }
+
+/* Main Section Layout */
+.contact-main { padding: 80px 10%; background: #ffffff; }
+.contact-wrapper { display: flex; flex-direction: column; gap: 60px; }
+
+/* Info Grid Styling */
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.info-card {
+    background: #f8fbff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #e1e9f5;
+    transition: 0.3s;
+}
+
+.info-card:hover { transform: translateY(-10px); border-color: #007bff; }
+.info-card i { font-size: 2.5rem; color: #007bff; margin-bottom: 20px; }
+.info-card h3 { font-size: 1.3rem; color: #2c3e50; margin-bottom: 15px; }
+.info-card p { color: #5d6d7e; font-size: 0.95rem; line-height: 1.6; }
+
+/* Form and Map Split */
+.contact-content-split {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+}
+
+.contact-form-box {
+    flex: 1;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    border: 1px solid #eef2f6;
+}
+
+.contact-form-box h2 { margin-bottom: 30px; color: #2c3e50; }
+
+.form-row { display: flex; gap: 20px; margin-bottom: 20px; }
+.contact-form-box input, .contact-form-box textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+.contact-form-box input:focus, .contact-form-box textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    background: white;
+}
+
+.btn-send {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-send:hover { background: #0056b3; transform: scale(1.02); }
+
+.map-box {
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #eef2f6;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .contact-content-split { flex-direction: column; }
+    .form-row { flex-direction: column; gap: 0; }
+    .map-box { height: 400px; }
+}

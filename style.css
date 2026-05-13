@@ -1,0 +1,657 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+
+
+
+/* heading section */
+
+.nav {
+    width: 100%;
+    height: 80px; /* Thoda height kam kiya taake zyada clean lage */
+    padding: 0 50px;
+    background-color: #ffffff; /* Professional sites white navbar use karti hain */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1); /* Halka shadow depth ke liye */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo Styling */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.nav-logo i {
+    font-size: 2.2rem;
+    color: #007bff; /* Main Theme Blue */
+}
+
+.nav-logo span {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #2c3e50; /* Dark Grey/Black */
+    letter-spacing: -1px;
+}
+
+/* "Care" part ko alag color dene ke liye */
+.nav-logo span span {
+    color: #007bff;
+    font-weight: 700;
+}
+
+/* Links Section */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #5d6d7e;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* Login Button ko thoda alag dikhane ke liye */
+.nav-login {
+    background-color: #007bff;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.nav-login:hover {
+    background-color: #0056b3;
+}
+/* main section  */
+
+
+/* hero section  */
+
+
+.hero-section {
+    width: 100%;
+    min-height: 80vh;
+    /* Split background effect: Left white, Right light blue */
+    background: linear-gradient(to right, #ffffff 55%, #eef5ff 45%); 
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-text { width: 50%; }
+
+.hero-text h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span { color: #007bff; }
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #5d6d7e;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-btns { display: flex; gap: 20px; margin-bottom: 30px; }
+
+.btn-book {
+    background: #007bff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-services {
+    border: 1px solid #007bff;
+    color: #007bff;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.hero-features { display: flex; gap: 20px; }
+
+.feat-item {
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #2c3e50;
+}
+
+.feat-item i {
+    color: #007bff;
+    background: #eef5ff;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.hero-image {
+    width: 45%;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 95%; /* Adjust size according to your image */
+    z-index: 1;
+}
+
+.floating-badge {
+    position: absolute;
+    top: 25%;
+    left: -10%; /* Badge thoda image ke oopar overlap karega */
+    background: #007bff;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 2;
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.2);
+}
+
+.badge-text h3 { font-size: 1.5rem; margin: 0; }
+.badge-text p { font-size: 0.8rem; margin: 0; opacity: 0.9; }
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .hero-section {
+        background: #ffffff;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .hero-container { flex-direction: column; }
+    .hero-text, .hero-image { width: 100%; }
+    .hero-btns { justify-content: center; }
+    .hero-features { justify-content: center; }
+    .hero-image { margin-top: 50px; }
+    .floating-badge { left: 0; }
+}
+
+
+/* service section  */
+
+.service-section{
+    width: 100%;
+    height: 1000px;
+    background-color: white;
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+}
+.service-title{
+    width: 100%;
+    height: 250px;
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.heartbeat{
+    width: 200px;
+    height: 50px;
+    background-image: url('heartbeat.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* Container ko Grid mein convert karein */
+.service-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 Columns */
+    grid-template-rows: repeat(2, 300px);  /* 2 Rows */
+    gap: 30px;
+    padding: 0 50px;
+    margin-top: 20px;
+}
+
+/* Common Styling for all Cards */
+.service-container div[class^="service-card"] {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    position: relative; /* Image ko absolute position karne ke liye */
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 123, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.service-container div[class^="service-card"]:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 123, 255, 0.12);
+}
+
+/* Individual Images (Background Graphics) */
+/* Yahan aap apni images ka path dalen */
+
+.service-card1 {
+    background-image: url('/cardiology.jpeg'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+.service-card2 {
+    background-image: url('/neurology.webp'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+.service-card3 {
+    background-image: url('/orthopedics.jpeg'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+.service-card4 {
+    background-image: url('gastroenterology.jpeg'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+.service-card5 {
+    background-image: url('pulmonology.jpeg'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+.service-card6 {
+    background-image: url('padiatrics.jpeg'); /* Yahan link dein */
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 45%;
+}
+
+/* Responsive: Mobile view ke liye 1 column */
+@media (max-width: 992px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+}
+/* Icon Box Styling */
+.s-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(0, 123, 255, 0.1); /* Halka blue background */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.s-icon-box i {
+    font-size: 25px;
+    color: #007bff; /* Main Theme Blue */
+}
+
+/* Card Content Styling */
+.s-card-content h3 {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.s-card-content p {
+    font-size: 0.95rem;
+    color: #5d6d7e;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    max-width: 80%; /* Text ko image ke upar jane se rokne ke liye */
+}
+
+/* Learn More Link */
+.s-learn-more {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: gap 0.3s ease;
+}
+
+.s-learn-more:hover {
+    gap: 12px; /* Arrow thoda move karega hover par */
+}
+
+
+
+
+/* doctors section  */
+
+/* Container: Poori width cover karne ke liye */
+.dr-card-container {
+    width: 100%;
+    padding: 80px 4%; /* Side mein halka sa margin professional lagta hai */
+    background-color: #f8fbff;
+    display: grid;
+    /* Ek row mein 3 cards, aur mobile par apne aap adjust hone ke liye */
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 40px; /* Cards ke beech ki doori */
+}
+
+.dr-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 1px solid #eef2f6;
+    height: 100%; /* Saare cards ek barabar height ke honge */
+}
+
+/* Hover Effect: Card thoda ubhrega aur shadow gehri hogi */
+.dr-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 123, 255, 0.12);
+}
+
+/* Image Section Styling */
+/* COMMENT: Yahan doctor ki image ka path lagaiye (dr-img1, 2, 3) */
+.dr-img1-card, .dr-img2-card, .dr-img3-card {
+    width: 100%;
+    height: 280px; /* Badi images professional lagti hain */
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    transition: 0.5s ease;
+}
+
+/* Specific Image Links - COMMENT: Yahan path update karein */
+.dr-img1-card { background-image: url('/dr-img1.webp'); }
+.dr-img2-card { background-image: url('/dr-img2.webp'); }
+.dr-img3-card { background-image: url('/dr-img3.webp'); }
+
+/* Content Section */
+.dr-content-card {
+    padding: 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.dr-content-card h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+/* Icons aur Details Styling */
+.speciality {
+    color: #007bff;
+    font-weight: 600;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.hospital {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Professional Divider */
+.divider {
+    width: 50px;
+    height: 4px;
+    background: #007bff;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.bio {
+    font-size: 0.95rem;
+    color: #5d6d7e;
+    line-height: 1.7;
+    flex-grow: 1; /* Bio kam hone par bhi button bottom mein rahega */
+}
+
+/* Button Styling: Full Width inside Card */
+.button {
+    padding: 0 30px 30px 30px;
+}
+
+.button button {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 12px;
+    background-color: #007bff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.button button:hover {
+    background-color: #0056b3;
+}
+
+.button a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    display: block;
+    width: 100%;
+    line-height: 50px;
+}
+
+/* Responsive: Choti screens ke liye */
+@media (max-width: 600px) {
+    .dr-card-container {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+    }
+}
+
+
+
+
+
+
+.main-footer {
+    background-color: #f8fbff; /* Halka blueish white background */
+    padding: 80px 0 20px 0;
+    border-top: 1px solid #e1e9f5;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    gap: 40px;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-logo {
+    color: #007bff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.footer-col h3 {
+    color: #2c3e50;
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Heading ke niche choti blue line */
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 3px;
+    background-color: #007bff;
+}
+
+.footer-col p {
+    color: #5d6d7e;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* Quick Links List */
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #5d6d7e;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #007bff;
+    padding-left: 8px; /* Choti animation hover par */
+}
+
+/* Contact Items */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    color: #5d6d7e;
+    font-size: 0.95rem;
+}
+
+.contact-item i {
+    color: #007bff;
+    font-size: 1.1rem;
+}
+
+/* Social Media Icons */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    background-color: #eef5ff;
+    color: #007bff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #007bff;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #e1e9f5;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* Responsive Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-col h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .contact-item {
+        justify-content: center;
+    }
+    .social-links {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | SifanCare Hospital</title>
+    <link rel="stylesheet" href="/doctorss.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="nav">
+        <div class="nav-logo">
+            <i class="fa-solid fa-hospital-user"></i>
+            <span>Sifan<span>Care</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="doctors.html" class="active">Doctors</a>
+            <a href="services.html">Services</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="nav-login">Login/Signup</a>
+        </div>
+    </div>
+
+    <section class="dr-page-header">
+        <div class="header-content">
+            <p class="breadcrumb">Home > Doctors</p>
+            <h1>Our Doctors</h1>
+            <p class="sub-text">Meet our experienced and highly qualified doctors who are dedicated to your health and well-being.</p>
+        </div>
+        <div class="header-visual">
+            <img src="/doctor-hero.jpg" alt="Doctor Banner">
+        </div>
+    </section>
+
+    <div class="dr-listing-container">
+        
+        <aside class="filter-sidebar">
+            <div class="filter-header">
+                <h3>Filter Doctors</h3>
+                <i class="fa-solid fa-sliders"></i>
+            </div>
+            
+            <div class="filter-group">
+                <label>Search Doctors</label>
+                <div class="search-input">
+                    <input type="text" placeholder="Search by name...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label>Specialization</label>
+                <select>
+                    <option>All Specializations</option>
+                    <option>Cardiology</option>
+                    <option>Neurology</option>
+                    <option>Pediatrics</option>
+                    <option>Orthopedics Surgeon</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Experience</label>
+                <select>
+                    <option>All Experience</option>
+                    <option>5+ Years Experience</option>
+                    <option>10+ Years Experience</option>
+                    <option>15+ Years Experience</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label>Gender</label>
+                <select>
+                    <option>All Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+
+            <button class="btn-apply-filters">Apply Filters</button>
+            <button class="btn-reset-filters">Reset Filters</button>
+        </aside>
+
+        <main class="dr-grid-section">
+            <div class="grid-top-bar">
+                <span>Showing 1-8 of 24 doctors</span>
+                <div class="sort-by">
+                    Sort By: <select><option>Most Popular</option><option>Experience</option></select>
+                </div>
+            </div>
+
+            <div class="doctor-listing-grid">
+                <div class="dr-listing-card">
+                    <div class="dr-card-top">
+                        <img src="/dr-img1.webp" alt="Dr. John">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dr-card-info">
+                        <h3>Dr. John Smith</h3>
+                        <p class="dept-text">Cardiologist</p>
+                        <p class="exp-text"><i class="fa-regular fa-clock"></i> 15+ Years Experience</p>
+                        <button class="btn-grid-appointment"><i class="fa-regular fa-calendar-check"></i> Book Appointment</button>
+                    </div>
+                </div>
+
+                <div class="dr-listing-card">
+                    <div class="dr-card-top">
+                        <img src="/dr-img3.webp" alt="Dr. Sarah">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="dr-card-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="dept-text">Neurologist</p>
+                        <p class="exp-text"><i class="fa-regular fa-clock"></i> 12+ Years Experience</p>
+                        <button class="btn-grid-appointment"><i class="fa-regular fa-calendar-check"></i> Book Appointment</button>
+                    </div>
+                </div>
+                </div>
+
+            <div class="pagination">
+                <button class="p-btn active">1</button>
+                <button class="p-btn">2</button>
+                <button class="p-btn">3</button>
+                <button class="p-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </main>
+    </div>
+
+
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h2 class="footer-logo">MediCare</h2>
+            <p>Providing world-class healthcare services with a touch of compassion and advanced technology. Your health is our only priority.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="doctors.html">Our Doctors</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="appointment.html">Book Appointment</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Sifan city  Road, Patna, Bihar</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 74835 27759</span>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>support@medicare.com</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 SifanCare Hospital. All Rights Reserved. | Powered by <strong>Sifan Technology</strong></p>
+    </div>
+</footer>
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Specialist Doctors | SifanCare</title>
+    <link rel="stylesheet" href="/temp.css">
+    <link rel="stylesheet" href="/doctorss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar (Same as Index)
+    <div class="nav">
+        <div class="nav-logo">
+            <i class="fa-solid fa-hospital-user"></i>
+            <span>Sifan<span>Care</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="doctors.html" style="color: #007bff;">Doctors</a>
+            <a href="services.html">Services</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="nav-login">Login/Signup</a>
+        </div>
+    </div>
+
+    <!-- Doctors Header -->
+    <!-- <section class="dr-header">
+        <h1>Mulaqat kijiye hamare <span>Mahir-e-Nafshiyat</span> se</h1>
+        <p>Expert doctors dedicated to your wellness with advanced medical expertise.</p>
+    </section> -->
+
+    <!-- Filter Section (Optional but looks premium) -->
+    <!-- <div class="filter-container">
+        <button class="active">All Doctors</button>
+        <button>Cardiology</button>
+        <button>Neurology</button>
+        <button>Pediatrics</button>
+    </div>
+
+    <!-- Doctors Grid -->
+
+
+    <!-- <section class="doctors-grid">
+        <!-- Dr 1 -->
+        <!-- <div class="specialist-card">
+            <div class="dr-profile-img img-1"></div>
+            <div class="dr-info">
+                <span class="tag">Cardiologist</span>
+                <h3>Dr. Naresh Trehan</h3>
+                <p>Chairman, Medanta. 20+ years of heart-saving excellence.</p>
+                <div class="dr-stats">
+                    <span><i class="fa-solid fa-star"></i> 4.9</span>
+                    <span><i class="fa-solid fa-user-check"></i> 10k+ Patients</span>
+                </div>
+                <a href="appointment.html" class="book-mini-btn">Consult Now</a>
+            </div>
+        </div> --> 
+
+        <!-- Dr 2 -->
+        <!-- <div class="specialist-card">
+            <div class="dr-profile-img img-2"></div>
+            <div class="dr-info">
+                <span class="tag">Gynecologist</span>
+                <h3>Dr. Zoya Siddiqui</h3>
+                <p>Pioneer in IVF & Reproductive Medicine in India.</p>
+                <div class="dr-stats">
+                    <span><i class="fa-solid fa-star"></i> 5.0</span>
+                    <span><i class="fa-solid fa-user-check"></i> 5k+ Families</span>
+                </div> 
+                <a href="appointment.html" class="book-mini-btn">Consult Now</a>
+            </div>
+        </div> -->
+
+        <!-- Dr 3 -->
+        <!-- <div class="specialist-card">
+            <div class="dr-profile-img img-3"></div>
+            <div class="dr-info">
+                <span class="tag">Pediatrician</span>
+                <h3>Dr. Tessy Thomas</h3>
+                <p>Specialist in child health and newborn intensive care.</p>
+                <div class="dr-stats">
+                    <span><i class="fa-solid fa-star"></i> 4.8</span>
+                    <span><i class="fa-solid fa-user-check"></i> 8k+ Kids</span>
+                </div>
+                <a href="appointment.html" class="book-mini-btn">Consult Now</a>
+            </div>
+        </div>  -->
+
+        <!-- Dr 4 (Naya add kiya grid bharno ko) -->
+        <!-- <div class="specialist-card">
+            <div class="dr-profile-img img-4"></div>
+            <div class="dr-info">
+                <span class="tag">Neurologist</span>
+                <h3>Dr. Aman Verma</h3>
+                <p>Expert in Brain surgery and nervous system recovery.</p>
+                <div class="dr-stats">
+                    <span><i class="fa-solid fa-star"></i> 4.7</span>
+                    <span><i class="fa-solid fa-user-check"></i> 3k+ Patients</span>
+                </div>
+                <a href="appointment.html" class="book-mini-btn">Consult Now</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer Copy-Paste from Index -->
+<!-- 
+</body>
+</html> --> -->

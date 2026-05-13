@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | SifanCare Hospital</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/appointment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="nav">
+        <div class="nav-logo">
+            <i class="fa-solid fa-hospital-user"></i>
+            <span>Sifan<span>Care</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="services.html">Services</a>
+            <a href="appointment.html" class="active">Appointment</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="nav-login">Login/Signup</a>
+        </div>
+    </div>
+
+    <section class="apt-header">
+        <div class="header-content">
+            <p class="breadcrumb">Home > Appointment</p>
+            <h1>Book an <span>Appointment</span></h1>
+            <p class="sub-text">Schedule your visit with our experienced doctors and take the first step towards better
+                health.</p>
+        </div>
+        <div class="header-img">
+            <img src="/appointment dr.jpg" alt="Appointment Header">
+        </div>
+    </section>
+
+    <div class="apt-main-container">
+
+        <div class="apt-form-section">
+            <div class="form-card">
+                <div class="form-title">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    <h3>Appointment Details</h3>
+                </div>
+
+                <form action="#" class="booking-form">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-user"></i>
+                                <input type="text" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Phone Number</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone-flip"></i>
+                                <input type="tel" placeholder="Enter your phone number" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Email Address</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-envelope"></i>
+                                <input type="email" placeholder="Enter your email address">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Select Doctor</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user-doctor"></i>
+                                <select required>
+                                    <option value="" disabled selected>Choose a doctor</option>
+                                    <option>Dr. Naresh Trehan</option>
+                                    <option>Dr. Firuza Parikh</option>
+                                    <option>Dr. Indira Hinduja</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Select Department</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-grip"></i>
+                                <select required>
+                                    <option value="" disabled selected>Choose department</option>
+                                    <option>Cardiology</option>
+                                    <option>Neurology</option>
+                                    <option>Gastroenterology</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Appointment Date</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-calendar-days"></i>
+                                <input type="date" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Appointment Time</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-clock"></i>
+                                <select required>
+                                    <option value="" disabled selected>Select time</option>
+                                    <option>10:00 AM - 12:00 PM</option>
+                                    <option>02:00 PM - 04:00 PM</option>
+                                    <option>06:00 PM - 08:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Reason for Visit</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-file-lines"></i>
+                                <input type="text" placeholder="Enter reason for visit">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Additional Message (Optional)</label>
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-message"></i>
+                            <textarea rows="4" placeholder="Write any additional information..."></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-confirm-apt">
+                        <i class="fa-regular fa-calendar-check"></i> Confirm Appointment
+                    </button>
+                </form>
+
+                <div class="data-security-note">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <p>Your data is safe and secure with us. We respect your privacy and do not share your information.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="apt-info-section">
+            <div class="info-card">
+                <h3>Why Choose Us?</h3>
+                <div class="info-item">
+                    <i class="fa-solid fa-users"></i>
+                    <div>
+                        <h4>Expert Doctors</h4>
+                        <p>Consult with highly qualified and experienced doctors.</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-regular fa-calendar"></i>
+                    <div>
+                        <h4>Quick Appointment</h4>
+                        <p>Book your appointment in just a few minutes.</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <div>
+                        <h4>Patient First</h4>
+                        <p>Your health and comfort are our top priority.</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-building-circle-check"></i>
+                    <div>
+                        <h4>Advanced Facilities</h4>
+                        <p>We use the latest technology for better diagnosis.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="need-help-card">
+                <h3>Need Help?</h3>
+                <p>Our support team is available 24/7 to assist you.</p>
+                <div class="contact-row">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+91 74835 27759</span>
+                </div>
+                <div class="contact-row">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>support@sifancare.com</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h2 class="footer-logo">MediCare</h2>
+                <p>Providing world-class healthcare services with a touch of compassion and advanced technology. Your
+                    health is our only priority.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="doctors.html">Our Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Sifan city Road, Patna, Bihar</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+91 74835 27759</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>support@medicare.com</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 SifanCare Hospital. All Rights Reserved. | Powered by <strong>Sifan Technology</strong></p>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

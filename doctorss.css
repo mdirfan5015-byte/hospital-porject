@@ -1,0 +1,245 @@
+/* Doctor Page Header */
+.dr-page-header {
+    width: 100%;
+    height: 350px;
+    background-color: #f0f7ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-content h1 { font-size: 3.5rem; color: #2c3e50; margin-bottom: 10px; }
+.header-content .sub-text { color: #5d6d7e; font-size: 1.1rem; max-width: 500px; }
+.header-visual img { height: 400px; opacity: 0.8; }
+
+/* Main Container Layout */
+.dr-listing-container {
+    max-width: 1400px;
+    margin: 60px auto;
+    display: flex;
+    gap: 40px;
+    padding: 0 50px;
+}
+
+/* Sidebar Styling */
+.filter-sidebar {
+    width: 320px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #eef2f6;
+    height: fit-content;
+}
+
+.filter-header { display: flex; justify-content: space-between; margin-bottom: 25px; color: #2c3e50; }
+.filter-group { margin-bottom: 25px; }
+.filter-group label { display: block; font-weight: 600; margin-bottom: 10px; font-size: 0.9rem; color: #2c3e50; }
+
+.search-input { position: relative; }
+.search-input input { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; background: #fafafa; }
+.search-input i { position: absolute; right: 15px; top: 15px; color: #aaa; }
+
+.filter-group select { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #ddd; color: #5d6d7e; }
+
+.btn-apply-filters { width: 100%; padding: 15px; background: #007bff; color: white; border: none; border-radius: 10px; margin-bottom: 15px; font-weight: 600; cursor: pointer; }
+.btn-reset-filters { width: 100%; padding: 15px; background: white; color: #007bff; border: 1px solid #007bff; border-radius: 10px; font-weight: 600; cursor: pointer; }
+
+/* Grid Main Section */
+.dr-grid-section { flex: 1; }
+.grid-top-bar { display: flex; justify-content: space-between; margin-bottom: 30px; color: #7f8c8d; font-size: 0.95rem; }
+
+.doctor-listing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* Listing Card Styling */
+.dr-listing-card {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #eef2f6;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.dr-listing-card:hover { transform: translateY(-8px); box-shadow: 0 15px 35px rgba(0,0,0,0.05); }
+
+.dr-card-top { position: relative; height: 240px; overflow: hidden; }
+.dr-card-top img { width: 100%; height: 100%; object-fit: cover; }
+
+.wishlist-btn {
+    position: absolute; top: 15px; right: 15px; background: white; border: none; border-radius: 50%;
+    width: 38px; height: 38px; color: #007bff; box-shadow: 0 5px 15px rgba(0,0,0,0.1); cursor: pointer;
+}
+
+.dr-card-info { padding: 25px; }
+.dr-card-info h3 { font-size: 1.2rem; color: #2c3e50; margin-bottom: 5px; }
+.dept-text { color: #007bff; font-weight: 700; font-size: 0.85rem; margin-bottom: 8px; }
+.exp-text { color: #7f8c8d; font-size: 0.8rem; margin-bottom: 20px; display: flex; gap: 8px; align-items: center; }
+
+.btn-grid-appointment {
+    width: 100%; padding: 12px; border: 1px solid #007bff; background: white; color: #007bff;
+    border-radius: 10px; font-weight: 600; transition: 0.3s; cursor: pointer;
+}
+
+.btn-grid-appointment:hover { background: #007bff; color: white; }
+
+/* Pagination */
+.pagination { margin-top: 50px; display: flex; justify-content: center; gap: 12px; }
+.p-btn { width: 45px; height: 45px; border-radius: 10px; border: 1px solid #ddd; background: white; font-weight: 600; cursor: pointer; }
+.p-btn.active { background: #007bff; color: white; border: none; }
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .dr-listing-container { flex-direction: column; padding: 0 20px; }
+    .filter-sidebar { width: 100%; }
+    .dr-page-header { padding: 0 5%; text-align: center; }
+    .header-visual { display: none; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Doctors Page Specific Styling
+
+.dr-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f0f7ff;
+}
+
+.dr-header h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+}
+
+.dr-header h1 span {
+    color: #007bff;
+}
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.filter-container button {
+    padding: 10px 25px;
+    border: 1px solid #007bff;
+    background: transparent;
+    color: #007bff;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.filter-container button.active, .filter-container button:hover {
+    background: #007bff;
+    color: white;
+}
+
+/* Doctors Grid Layout */
+/* .doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 80px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.specialist-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.specialist-card:hover {
+    transform: translateY(-10px);
+}
+
+.dr-profile-img {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Yahan Images replace karlein */
+/*.img-1 { background-image: url('/dr-img1.webp'); }
+.img-2 { background-image: url('/dr-img2.webp'); }
+.img-3 { background-image: url('/dr-img3.webp'); }
+.img-4 { background-image: url('/dr-img4.webp'); }
+
+.dr-info {
+    padding: 20px;
+}
+
+.tag {
+    background: #eef5ff;
+    color: #007bff;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.dr-info h3 {
+    margin: 15px 0 10px;
+    color: #2c3e50;
+}
+
+.dr-info p {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+.dr-stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 15px;
+    font-size: 0.85rem;
+}
+
+.dr-stats i { color: #f1c40f; }
+
+.book-mini-btn {
+    display: block;
+    text-align: center;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.book-mini-btn:hover {
+    background: #0056b3;
+}
+
+@media (max-width: 768px) {
+    .doctors-grid { padding: 20px; }
+} */ 

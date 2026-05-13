@@ -1,0 +1,91 @@
+/* Services Page Header */
+.services-header {
+    width: 100%;
+    min-height: 450px;
+    background-color: #f0f7ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.s-header-content h1 { font-size: 4rem; color: #2c3e50; }
+.s-header-content h1 span { color: #007bff; }
+.s-header-content .sub-text { color: #5d6d7e; font-size: 1.1rem; max-width: 550px; margin: 20px 0; line-height: 1.6; }
+
+/* Stats Bar in Header */
+.header-stats { display: flex; gap: 30px; margin-top: 40px; }
+.stat-box { display: flex; align-items: center; gap: 15px; background: white; padding: 15px 25px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.stat-box i { font-size: 1.8rem; color: #007bff; }
+.stat-box h3 { font-size: 1.4rem; color: #2c3e50; }
+.stat-box p { font-size: 0.85rem; color: #7f8c8d; }
+
+.s-header-img img { height: 480px; transform: translateY(20px); }
+
+/* Explore Services Section */
+.explore-services { padding: 80px 10%; text-align: center; background: #fff; }
+.section-title h2 { font-size: 2.5rem; color: #2c3e50; margin-bottom: 10px; }
+.section-title p { color: #7f8c8d; margin-bottom: 50px; }
+
+/* Grid Layout */
+.services-page-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* Individual Card Styling */
+.s-page-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    border: 1px solid #eef2f6;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.s-page-card:hover { transform: translateY(-10px); border-color: #007bff; box-shadow: 0 15px 35px rgba(0, 123, 255, 0.1); }
+
+.s-page-icon { 
+    width: 60px; height: 60px; background: #eef5ff; color: #007bff; 
+    border-radius: 15px; display: flex; justify-content: center; align-items: center;
+    font-size: 1.8rem; margin-bottom: 25px;
+}
+
+.s-page-card h3 { font-size: 1.3rem; color: #2c3e50; margin-bottom: 15px; }
+.s-page-card p { font-size: 0.9rem; color: #5d6d7e; line-height: 1.6; margin-bottom: 20px; }
+.s-page-card a { text-decoration: none; color: #007bff; font-weight: 600; font-size: 0.9rem; }
+
+/* Bottom CTA Bar Styling */
+.services-cta-bar {
+    margin: 80px 10%;
+    background: #f8fbff;
+    padding: 40px 60px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e1e9f5;
+}
+
+.cta-left { display: flex; align-items: center; gap: 20px; }
+.cta-left i { font-size: 2.5rem; color: #007bff; }
+.cta-left h4 { font-size: 1.2rem; color: #2c3e50; }
+
+.cta-right { display: flex; align-items: center; gap: 40px; }
+.cta-info { font-size: 0.95rem; color: #2c3e50; font-weight: 500; display: flex; gap: 10px; align-items: center; }
+
+.btn-cta-book {
+    background: #007bff; color: white; padding: 15px 30px; 
+    border-radius: 10px; text-decoration: none; font-weight: 600;
+}
+
+/* Responsive Fix */
+@media (max-width: 1024px) {
+    .services-header { flex-direction: column; padding: 50px 5%; text-align: center; }
+    .header-stats { justify-content: center; flex-wrap: wrap; }
+    .s-header-img { display: none; }
+    .services-cta-bar { flex-direction: column; gap: 30px; text-align: center; }
+    .cta-right { flex-direction: column; gap: 15px; }
+}
